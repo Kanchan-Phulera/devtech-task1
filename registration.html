@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <hgroup>
+            <h1>DevTech IT Solution</h1>
+            <p>Your Vision. Our Tech.</p>
+        </hgroup>
+
+        <nav>
+            <a href="index.html" style="text-decoration: none;">Home</a> | &nbsp;
+            <a href="about.html" style="text-decoration: none;">About Us</a> | &nbsp;
+            <a href="internship.html" style="text-decoration: none;">Internships</a> | &nbsp;
+            <a href="registration.html" style="text-decoration: none;">Registration</a> | &nbsp;
+            <a href="student-dashboard.html" style="text-decoration: none;">Dashboard</a> | &nbsp;
+            <a href="attendance.html" style="text-decoration: none;">Attendance</a> | &nbsp;
+            <a href="gallery.html" style="text-decoration: none;">Gallery</a> | &nbsp;
+            <a href="faq.html" style="text-decoration: none;">FAQ</a> | &nbsp;
+            <a href="contact.html" style="text-decoration: none;">Contact Us</a> | &nbsp;
+            <a href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+    <h1><mark>Student Internship Registration</mark></h1>
+
+    <p>Fill in the following details to apply for your preferred internship.</p>
+
+    <form action="student-dashboard.html" method="get">
+
+        <fieldset style="border: 2px solid #661f1f;">
+            <legend><b>Personal Information</b></legend>
+            <br>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter full name" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password"
+                   minlength="8" placeholder="Enter password" required>
+            <br><br>
+
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="contact"
+                    maxlength="10" placeholder="Enter mobile number" required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age"
+                   placeholder="Enter your age">
+            <br><br>
+
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="address">Address:</label>
+            <br>
+            <textarea id="address" name="address"
+                      rows="4" cols="40" placeholder="Enter your address"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border: 2px solid #661f1f;">
+            <legend><b>Academic Information</b></legend>
+
+            <br>
+            <label for="college">College Name:</label>
+            <input type="text" id="college" name="college" placeholder="Enter college name" required>
+            <br><br>
+
+            <label for="degree">Qualification:</label>
+            <select id="degree" name="degree" required>
+                <optgroup label="Undergraduate">
+                    <option>BE</option>
+                    <option>BTech</option>
+                    <option>BCA</option>
+                    <option>BSc</option>
+                </optgroup>
+
+                <optgroup label="Postgraduate">
+                    <option>ME</option>
+                    <option>MTech</option>
+                    <option>MCA</option>
+                </optgroup>
+            </select>
+            <br><br>
+
+            <label for="branch">Branch:</label>
+            <input type="text" id="branch" name="branch" list="branches">
+
+            <datalist id="branches">
+                <option value="Computer Engineering">
+                <option value="Information Technology">
+                <option value="Electronics and Telecommunication">
+                <option value="Artificial Intelligence">
+            </datalist>
+            <br><br>
+
+            <label for="cgpa">CGPA:</label>
+            <input type="number" id="cgpa" name="cgpa"
+                   min="0" max="10" step="0.01">
+            <br><br>
+
+            <label for="graduation">Graduation Year:</label>
+            <input type="number" id="graduation" name="graduation" placeholder="Enter graduation year">
+            <br><br>
+
+            <label for="github">GitHub Profile:</label>
+            <input type="url" id="github" name="github" placeholder="Enter GitHub profile URL">
+            <br><br>
+
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume" accept=".pdf,.docx,.doc,.pn
+            g,.jpg,.jpeg">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border: 2px solid #661f1f;">
+            <legend><b>Internship Preferences</b></legend>
+
+            <br>
+            <label for="domain">Select Domain:</label>
+            <select id="domain" name="domain" required>
+                <option value="">Select Domain</option>
+                <option>Full Stack Development</option>
+                <option>Python Development</option>
+                <option>Frontend Development</option>
+                <option>AI and Machine Learning</option>
+                <option>Data Analytics</option>
+            </select>
+            <br><br>
+
+            <label for="search">Search Skills:</label>
+            <input type="search" id="search" name="search" placeholder="Search skills">
+            <br><br>
+
+            <span><b>Technical Skills:</b></span>
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label>
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label>
+            <br><br>
+            <label for="skill">Coding Confidence:</label>
+            <input type="range" id="skill" name="skill"
+                   min="0" max="100" value="20">
+            <br><br>
+            <label for="week">Preferred Joining Week:</label>
+            <input type="week" id="week" name="week">
+            <br><br>
+
+            <label for="time">Preferred Training Time:</label>
+            <input type="time" id="time" name="time">
+            <br><br>
+
+            <label for="interview">Preferred Interview Date and Time:</label>
+            <input type="datetime-local" id="interview" name="interview">
+            <br><br>
+
+            <label for="color">Preferred Profile Color:</label>
+            <input type="color" id="color" name="color">
+            <br><br>
+
+            <input type="hidden" name="source" value="internship-portal">
+
+            <label for="reason">Why do you want this internship?</label>
+            <br>
+            <textarea id="reason" name="reason"
+                      rows="4" cols="40" maxlength="500" placeholder="Please explain your interest in this internship..."></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" id="terms" required>
+        <label for="terms">I confirm that the provided details are correct.</label>
+
+        <br><br>
+
+        <input type="submit" value="Register">&nbsp;
+        <input type="reset" value="Clear Form">&nbsp;
+        <input type="button" value="Help">&nbsp;
+
+        <input type="image" src=""
+               alt="Register" width="100" height="40">
+
+    </form>
+</main>
+</body>
+
+</html>
