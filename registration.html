@@ -5,79 +5,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-    <header>
-        <hgroup>
-            <h1>DevTech IT Solution</h1>
-            <p>Your Vision. Our Tech.</p>
+            <header id="header" class="header">
+        <hgroup id="brand" class="cname">
+            <img id="logo" class="logo" src="svg/student.svg" width="30" height="50" alt="">
+            <h1 id="title" class="title white-text">DevTech IT Solution</h1>
         </hgroup>
-
-        <nav>
-            <a href="index.html" style="text-decoration: none;">Home</a> | &nbsp;
-            <a href="about.html" style="text-decoration: none;">About Us</a> | &nbsp;
-            <a href="internship.html" style="text-decoration: none;">Internships</a> | &nbsp;
-            <a href="registration.html" style="text-decoration: none;">Registration</a> | &nbsp;
-            <a href="student-dashboard.html" style="text-decoration: none;">Dashboard</a> | &nbsp;
-            <a href="attendance.html" style="text-decoration: none;">Attendance</a> | &nbsp;
-            <a href="gallery.html" style="text-decoration: none;">Gallery</a> | &nbsp;
-            <a href="faq.html" style="text-decoration: none;">FAQ</a> | &nbsp;
-            <a href="contact.html" style="text-decoration: none;">Contact Us</a> | &nbsp;
-            <a href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
+        <p id="tag" class="vision white-text">Your Vision. Our Tech.</p>
+        <nav id="nav" class="nav">
+            <a class="antag" href="index.html" style="text-decoration: none;">Home</a>
+            <a class="antag" href="about.html" style="text-decoration: none;">About Us</a>
+            <a class="antag" href="internship.html" style="text-decoration: none;">Internships</a>
+            <a class="antag" href="registration.html" style="text-decoration: none;">Registration</a>
+            <a class="antag" href="student-dashboard.html" style="text-decoration: none;">Dashboard</a>
+            <a class="antag" href="attendance.html" style="text-decoration: none;">Attendance</a>
+            <a class="antag" href="gallery.html" style="text-decoration: none;">Gallery</a>
+            <a class="antag" href="faq.html" style="text-decoration: none;">FAQ</a>
+            <a class="antag" href="contact.html" style="text-decoration: none;">Contact Us</a>
+            <a class="antag" href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
         </nav>
     </header>
     <hr>
     <main>
-    <h1><mark>Student Internship Registration</mark></h1>
+    <h1 class="white-text">Student Internship Registration</h1>
 
-    <p>Fill in the following details to apply for your preferred internship.</p>
+    <p class="white-text">Fill in the following details to apply for your preferred internship.</p>
 
     <form action="student-dashboard.html" method="get">
 
-        <fieldset style="border: 2px solid #661f1f;">
-            <legend><b>Personal Information</b></legend>
+        <fieldset>
+            <legend class="white-text"><b>Personal Information</b></legend>
             <br>
-            <label for="name">Full Name:</label>
+            <label class="white-text" for="name">Full Name:</label>
             <input type="text" id="name" name="name"
                    placeholder="Enter full name" required>
             <br><br>
 
-            <label for="email">Email:</label>
+            <label class="white-text" for="email">Email:</label>
             <input type="email" id="email" name="email" placeholder="Enter email" required>
             <br><br>
 
-            <label for="password">Password:</label>
+            <label class="white-text" for="password">Password:</label>
             <input type="password" id="password"
                    minlength="8" placeholder="Enter password" required>
             <br><br>
 
-            <label for="phone">Mobile Number:</label>
+            <label class="white-text" for="phone">Mobile Number:</label>
             <input type="tel" id="phone" name="contact"
                     maxlength="10" placeholder="Enter mobile number" required>
             <br><br>
 
-            <label for="dob">Date of Birth:</label>
+            <label class="white-text" for="dob">Date of Birth:</label>
             <input type="date" id="dob" name="dob">
             <br><br>
 
-            <label for="age">Age:</label>
+            <label class="white-text" for="age">Age:</label>
             <input type="number" id="age" name="age"
                    placeholder="Enter your age">
             <br><br>
 
-            <p>Gender:</p>
+            <p class="white-text">Gender:</p>
             <input type="radio" id="male" name="gender" value="male">
-            <label for="male">Male</label>
+            <label class="white-text" for="male">Male</label>
 
             <input type="radio" id="female" name="gender" value="female">
-            <label for="female">Female</label>
+            <label class="white-text" for="female">Female</label>
 
             <input type="radio" id="other" name="gender" value="other">
-            <label for="other">Other</label>
+            <label class="white-text" for="other">Other</label>
             <br><br>
 
-            <label for="address">Address:</label>
+            <label class="white-text" for="address">Address:</label>
             <br>
             <textarea id="address" name="address"
                       rows="4" cols="40" placeholder="Enter your address"></textarea>
@@ -86,15 +87,15 @@
 
         <br>
 
-        <fieldset style="border: 2px solid #661f1f;">
-            <legend><b>Academic Information</b></legend>
+        <fieldset>
+            <legend class="white-text"><b>Academic Information</b></legend>
 
             <br>
-            <label for="college">College Name:</label>
+            <label class="white-text" for="college">College Name:</label>
             <input type="text" id="college" name="college" placeholder="Enter college name" required>
             <br><br>
 
-            <label for="degree">Qualification:</label>
+            <label class="white-text" for="degree">Qualification:</label>
             <select id="degree" name="degree" required>
                 <optgroup label="Undergraduate">
                     <option>BE</option>
@@ -111,7 +112,7 @@
             </select>
             <br><br>
 
-            <label for="branch">Branch:</label>
+            <label class="white-text" for="branch">Branch:</label>
             <input type="text" id="branch" name="branch" list="branches">
 
             <datalist id="branches">
@@ -122,20 +123,20 @@
             </datalist>
             <br><br>
 
-            <label for="cgpa">CGPA:</label>
+            <label class="white-text" for="cgpa">CGPA:</label>
             <input type="number" id="cgpa" name="cgpa"
                    min="0" max="10" step="0.01">
             <br><br>
 
-            <label for="graduation">Graduation Year:</label>
+            <label class="white-text" for="graduation">Graduation Year:</label>
             <input type="number" id="graduation" name="graduation" placeholder="Enter graduation year">
             <br><br>
 
-            <label for="github">GitHub Profile:</label>
+            <label class="white-text" for="github">GitHub Profile:</label>
             <input type="url" id="github" name="github" placeholder="Enter GitHub profile URL">
             <br><br>
 
-            <label for="resume">Upload Resume:</label>
+            <label class="white-text" for="resume">Upload Resume:</label>
             <input type="file" id="resume" accept=".pdf,.docx,.doc,.pn
             g,.jpg,.jpeg">
 
@@ -143,11 +144,11 @@
 
         <br>
 
-        <fieldset style="border: 2px solid #661f1f;">
-            <legend><b>Internship Preferences</b></legend>
+        <fieldset>
+            <legend class="white-text"><b>Internship Preferences</b></legend>
 
             <br>
-            <label for="domain">Select Domain:</label>
+            <label class="white-text" for="domain">Select Domain:</label>
             <select id="domain" name="domain" required>
                 <option value="">Select Domain</option>
                 <option>Full Stack Development</option>
@@ -158,41 +159,41 @@
             </select>
             <br><br>
 
-            <label for="search">Search Skills:</label>
+            <label class="white-text" for="search">Search Skills:</label>
             <input type="search" id="search" name="search" placeholder="Search skills">
             <br><br>
 
-            <span><b>Technical Skills:</b></span>
+            <span class="white-text"><b>Technical Skills:</b></span>
             <input type="checkbox" id="html" name="skills" value="HTML">
-            <label for="html">HTML</label>
+            <label class="white-text" for="html">HTML</label>
             <input type="checkbox" id="python" name="skills" value="Python">
-            <label for="python">Python</label>
+            <label class="white-text" for="python">Python</label>
             <input type="checkbox" id="java" name="skills" value="Java">
-            <label for="java">Java</label>
+            <label class="white-text" for="java">Java</label>
             <br><br>
-            <label for="skill">Coding Confidence:</label>
+            <label class="white-text" for="skill">Coding Confidence:</label>
             <input type="range" id="skill" name="skill"
                    min="0" max="100" value="20">
             <br><br>
-            <label for="week">Preferred Joining Week:</label>
+            <label class="white-text" for="week">Preferred Joining Week:</label>
             <input type="week" id="week" name="week">
             <br><br>
 
-            <label for="time">Preferred Training Time:</label>
+            <label class="white-text" for="time">Preferred Training Time:</label>
             <input type="time" id="time" name="time">
             <br><br>
 
-            <label for="interview">Preferred Interview Date and Time:</label>
+            <label class="white-text" for="interview">Preferred Interview Date and Time:</label>
             <input type="datetime-local" id="interview" name="interview">
             <br><br>
 
-            <label for="color">Preferred Profile Color:</label>
+            <label class="white-text" for="color">Preferred Profile Color:</label>
             <input type="color" id="color" name="color">
             <br><br>
 
             <input type="hidden" name="source" value="internship-portal">
 
-            <label for="reason">Why do you want this internship?</label>
+            <label class="white-text" for="reason">Why do you want this internship?</label>
             <br>
             <textarea id="reason" name="reason"
                       rows="4" cols="40" maxlength="500" placeholder="Please explain your interest in this internship..."></textarea>
@@ -202,7 +203,7 @@
         <br>
 
         <input type="checkbox" id="terms" required>
-        <label for="terms">I confirm that the provided details are correct.</label>
+        <label class="white-text" for="terms">I confirm that the provided details are correct.</label>
 
         <br><br>
 
@@ -213,6 +214,16 @@
 
     </form>
 </main>
+
+<hr id="footer-line" class="footer-line">
+<footer id="footer" class="footer">
+    <address id="address" class="address white-text">
+        Email: <a id="email" class="antag" href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a><br>
+        Website: <a id="web" class="antag" href="https://www.devtechitsolution.in">www.devtechitsolution.in</a>
+    </address>
+    <p id="copy" class="copy white-text"><small id="copytext" class="text white-text">&copy; 2026 DevTech IT Solution.</small></p>
+</footer>
+
 </body>
 
 </html>

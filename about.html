@@ -5,85 +5,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Company</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
-    <header>
-        <hgroup>
-            <h1>DevTech IT Solution</h1>
-            <p>Your Vision. Our Tech.</p>
+<body id="body" class="page">
+            <header id="header" class="header">
+        <hgroup id="brand" class="cname">
+            <img id="logo" class="logo" src="svg/student.svg" width="30" height="50" alt="">
+            <h1 id="title" class="title white-text">DevTech IT Solution</h1>
         </hgroup>
-
-        <nav>
-            <a href="index.html" style="text-decoration: none;">Home</a> | &nbsp;
-            <a href="about.html" style="text-decoration: none;">About Us</a> | &nbsp;
-            <a href="internship.html" style="text-decoration: none;">Internships</a> | &nbsp;
-            <a href="registration.html" style="text-decoration: none;">Registration</a> | &nbsp;
-            <a href="student-dashboard.html" style="text-decoration: none;">Dashboard</a> | &nbsp;
-            <a href="attendance.html" style="text-decoration: none;">Attendance</a> | &nbsp;
-            <a href="gallery.html" style="text-decoration: none;">Gallery</a> | &nbsp;
-            <a href="faq.html" style="text-decoration: none;">FAQ</a> | &nbsp;
-            <a href="contact.html" style="text-decoration: none;">Contact Us</a> | &nbsp;
-            <a href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
+        <p id="tag" class="vision white-text">Your Vision. Our Tech.</p>
+        <nav id="nav" class="nav">
+            <a id="home" class="antag" href="index.html" style="text-decoration: none;">Home</a>
+            <a id="about" class="antag" href="about.html" style="text-decoration: none;">About Us</a>
+            <a id="intern" class="antag" href="internship.html" style="text-decoration: none;">Internships</a>
+            <a id="register" class="antag" href="registration.html" style="text-decoration: none;">Registration</a>
+            <a id="dash" class="antag" href="student-dashboard.html" style="text-decoration: none;">Dashboard</a>
+            <a id="attend" class="antag" href="attendance.html" style="text-decoration: none;">Attendance</a>
+            <a id="gallery" class="antag" href="gallery.html" style="text-decoration: none;">Gallery</a>
+            <a id="faq" class="antag" href="faq.html" style="text-decoration: none;">FAQ</a>
+            <a id="contact" class="antag" href="contact.html" style="text-decoration: none;">Contact Us</a>
+            <a id="docs" class="antag" href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
         </nav>
     </header>
-    <hr>
-    <h2><mark>About DevTech IT Solution</mark></h2>
-    <p><b>DevTech IT Solution</b> is a leading technology company dedicated to providing high-quality technical training
-        and internship opportunities.</p>
-    <br>
-    <section>
-        <h3>Who We Are?</h3>
-        <p><b>DevTech IT Solution</b> focuses on technical
+    <hr id="line" class="line">
+    <main id="about-main" class="about-main">
+    <section id="intro-section" class="section about-box">
+        <h2 id="heading" class="heading white-text">About DevTech IT Solution</h2>
+        <p id="intro" class="text white-text"><b id="bold" class="bold">DevTech IT Solution</b> is a leading technology company dedicated to providing high-quality technical training
+            and internship opportunities.</p>
+    </section>
+    <section id="who" class="section about-box">
+        <h3 id="who-title" class="heading white-text">Who We Are?</h3>
+        <p id="who-text" class="text white-text"><b id="who-bold" class="bold">DevTech IT Solution</b> focuses on technical
             learning and professional development.</p>
 
-        <p>Our internship portal helps students gain
-            <em>practical knowledge</em> and improve their
+        <p id="learn-text" class="text white-text">Our internship portal helps students gain
+            <em id="em" class="em">practical knowledge</em> and improve their
             technical skills.
         </p>
     </section>
-    <h3>Our Vision</h3>
-    <p>
-        Your Vision. Our Tech.
-    </p>
+    <section id="vision-section" class="section about-box">
+        <h3 id="vision-title" class="heading white-text">Our Vision</h3>
+        <p id="vision" class="text white-text">
+            Your Vision. Our Tech.
+        </p>
     </section>
 
-    <section>
-        <h3>Our Services</h3>
-        <ul>
-            <li>Technical Training</li>
-            <li>Internship Programs</li>
-            <li>Project Development</li>
-            <li>Career Guidance</li>
+    <section id="services" class="section about-box">
+        <h3 id="service-title" class="heading white-text">Our Services</h3>
+        <ul id="service-list" class="list">
+            <li id="training" class="item white-text">Technical Training</li>
+            <li id="program" class="item white-text">Internship Programs</li>
+            <li id="project" class="item white-text">Project Development</li>
+            <li id="career" class="item white-text">Career Guidance</li>
         </ul>
     </section>
 
-    <section>
-        <h3>Benefits of Internship</h3>
-        <ol>
-            <li>Gain practical experience.</li>
-            <li>Improve programming skills.</li>
-            <li>Work on projects.</li>
-            <li>Develop professional skills.</li>
+    <section id="benefit" class="section about-box">
+        <h3 id="benefit-title" class="heading white-text">Benefits of Internship</h3>
+        <ol id="benefit-list" class="list">
+            <li id="exp" class="item white-text">Gain practical experience.</li>
+            <li id="code" class="item white-text">Improve programming skills.</li>
+            <li id="work" class="item white-text">Work on projects.</li>
+            <li id="skill" class="item white-text">Develop professional skills.</li>
         </ol>
     </section>
 
-    <div>
-        <h3>Learning Environment</h3>
-        <p>Learn <abbr title="HyperText Markup Language">HTML</abbr>
+    <section id="learn" class="section learn about-box">
+        <h3 id="learn-title" class="heading white-text">Learning Environment</h3>
+        <p id="html-text" class="text white-text">Learn <abbr id="html" class="abbr" title="HyperText Markup Language">HTML</abbr>
             and other web technologies.</p>
-        <p><dfn>Internship</dfn> is a training program that
+        <p id="dfn-text" class="text white-text"><dfn id="dfn" class="dfn">Internship</dfn> is a training program that
             provides practical work experience.</p>
-        <p>Our focus is <i>learning by doing</i>.</p>
-        <p>Remember: <q>Practice makes progress.</q></p>
+        <p id="focus" class="text white-text">Our focus is <i id="italic" class="italic">learning by doing</i>.</p>
+        <p id="quote" class="text white-text">Remember: <q id="q" class="quote">Practice makes progress.</q></p>
 
-        <p>Develop your <span>technical skills</span>
+        <p id="skill-text" class="text white-text">Develop your <span id="span" class="span white-text">technical skills</span>
             through regular practice.</p>
-    </div>
+    </section>
+    <br>
 
-    <hr>
+    <hr id="footline" class="line">
 
-    <a href="internship.html" style="text-decoration: none;">Explore Internship Programs</a>
+    <a id="explore" class="antag" href="internship.html" style="text-decoration: none;">Explore Internship Programs</a>
+    </main>
+
+    <hr id="footer-line" class="footer-line">
+    <footer id="footer" class="footer">
+        <address id="address" class="address white-text">
+            Email: <a id="email" class="antag" href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a><br>
+            Website: <a id="web" class="antag" href="https://www.devtechitsolution.in">www.devtechitsolution.in</a>
+        </address>
+        <p id="copy" class="copy white-text"><small id="copytext" class="text white-text">&copy; 2026 DevTech IT Solution.</small></p>
+    </footer>
 
 </body>
 

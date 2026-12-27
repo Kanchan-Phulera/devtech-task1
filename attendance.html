@@ -5,87 +5,97 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Attendance</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
-    <header>
-        <hgroup>
-            <h1>DevTech IT Solution</h1>
-            <p>Your Vision. Our Tech.</p>
+<body id="body" class="page">
+            <header id="header" class="header">
+        <hgroup id="brand" class="cname">
+            <img id="logo" class="logo" src="svg/student.svg" width="30" height="50" alt="">
+            <h1 id="title" class="title white-text">DevTech IT Solution</h1>
         </hgroup>
-
-        <nav>
-            <a href="index.html" style="text-decoration: none;">Home</a> | &nbsp;
-            <a href="about.html" style="text-decoration: none;">About Us</a> | &nbsp;
-            <a href="internship.html" style="text-decoration: none;">Internships</a> | &nbsp;
-            <a href="registration.html" style="text-decoration: none;">Registration</a> | &nbsp;
-            <a href="student-dashboard.html" style="text-decoration: none;">Dashboard</a> | &nbsp;
-            <a href="attendance.html" style="text-decoration: none;">Attendance</a> | &nbsp;
-            <a href="gallery.html" style="text-decoration: none;">Gallery</a> | &nbsp;
-            <a href="faq.html" style="text-decoration: none;">FAQ</a> | &nbsp;
-            <a href="contact.html" style="text-decoration: none;">Contact Us</a> | &nbsp;
-            <a href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
+        <p id="tag" class="vision white-text">Your Vision. Our Tech.</p>
+        <nav id="nav" class="nav">
+            <a id="home" class="antag" href="index.html" style="text-decoration: none;">Home</a>
+            <a id="about" class="antag" href="about.html" style="text-decoration: none;">About Us</a>
+            <a id="intern" class="antag" href="internship.html" style="text-decoration: none;">Internships</a>
+            <a id="register" class="antag" href="registration.html" style="text-decoration: none;">Registration</a>
+            <a id="dash" class="antag" href="student-dashboard.html" style="text-decoration: none;">Dashboard</a>
+            <a id="attend" class="antag" href="attendance.html" style="text-decoration: none;">Attendance</a>
+            <a id="gallery" class="antag" href="gallery.html" style="text-decoration: none;">Gallery</a>
+            <a id="faq" class="antag" href="faq.html" style="text-decoration: none;">FAQ</a>
+            <a id="contact" class="antag" href="contact.html" style="text-decoration: none;">Contact Us</a>
+            <a id="docs" class="antag" href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
         </nav>
     </header>
-    <hr>
-    <main>
-        <h1><mark>Student Attendance</mark></h1>
+    <hr id="line" class="line">
+    <main id="main" class="main">
+        <h1 id="heading" class="heading white-text">Student Attendance</h1>
 
-        <p>Check your daily attendance and overall attendance percentage.</p>
+        <p id="intro" class="text white-text">Check your daily attendance and overall attendance percentage.</p>
 
-        <section>
-            <h2>Daily Attendance Record</h2>
+        <section id="record" class="section">
+            <h2 id="record-title" class="heading white-text">Daily Attendance Record</h2>
 
-            <table border="4" cellpadding="8" cellspacing="2">
-                <thead>
-                    <tr>
-                        <th>Student Name</th>
-                        <th>Domain</th>
-                        <th>Date</th>
-                        <th>Status</th>
+            <table id="table" class="table"  border="4" cellpadding="8" cellspacing="4">
+                <thead id="head" class="head" cellpadding="2">
+                    <tr id="head-row" class="row">
+                        <th id="name-head" class="cell white-text">Student Name</th>
+                        <th id="domain-head" class="cell white-text">Domain</th>
+                        <th id="date-head" class="cell white-text">Date</th>
+                        <th id="status-head" class="cell white-text">Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>Kanchan Phulera</td>
-                        <td>Full Stack Development</td>
-                        <td>23 Dec 2026</td>
-                        <td>Present</td>
+                <tbody id="body" class="body">
+                    <tr id="row1" class="row">
+                        <td id="name1" class="cell white-text">Kanchan Phulera</td>
+                        <td id="domain1" class="cell white-text">Full Stack Development</td>
+                        <td id="date1" class="cell white-text">23 Dec 2026</td>
+                        <td id="status1" class="cell white-text">Present</td>
                     </tr>
-                    <tr>
-                        <td>Pooja </td>
-                        <td>Data Analytics</td>
-                        <td>23 Dec 2026</td>
-                        <td>Absent</td>
+                    <tr id="row2" class="row">
+                        <td id="name2" class="cell white-text">Pooja </td>
+                        <td id="domain2" class="cell white-text">Data Analytics</td>
+                        <td id="date2" class="cell white-text">23 Dec 2026</td>
+                        <td id="status2" class="cell white-text">Absent</td>
                     </tr>
 
-                    <tr>
-                        <td>William</td>
-                        <td>AI and ML</td>
-                        <td>23 Dec 2026</td>
-                        <td>Present</td>
+                    <tr id="row3" class="row">
+                        <td id="name3" class="cell white-text">William</td>
+                        <td id="domain3" class="cell white-text">AI and ML</td>
+                        <td id="date3" class="cell white-text">23 Dec 2026</td>
+                        <td id="status3" class="cell white-text">Present</td>
                     </tr>
                 </tbody>
             </table>
         </section>
-        <hr>
-        <section>
-            <h2>My Attendance Summary</h2>
+        <hr id="midline" class="line">
+        <section id="summary" class="section">
+            <h2 id="sum-title" class="heading white-text">My Attendance Summary</h2>
 
-            <p>Total Sessions: 2</p>
-            <p>Sessions Attended: 2</p>
-            <p>Sessions Missed: 0</p>
+            <p id="total" class="text white-text">Total Sessions: 2</p>
+            <p id="attended" class="text white-text">Sessions Attended: 2</p>
+            <p id="missed" class="text white-text">Sessions Missed: 0</p>
 
-            <p>Attendance:
-                <meter value="100" min="0" max="100"></meter>
+            <p id="percent" class="text white-text">Attendance:
+                <meter id="meter" class="meter" value="100" min="0" max="100"></meter>
                 100%
             </p>
 
-            <p><small>Regular attendance helps you stay updated with training.</small></p>
+            <p id="note" class="text white-text"><small id="small" class="small white-text">Regular attendance helps you stay updated with training.</small></p>
         </section>
 
-        <a href="student-dashboard.html" style="text-decoration: none;">Back to Dashboard</a>
+        <a id="back" class="antag" href="student-dashboard.html" style="text-decoration: none;">Back to Dashboard</a>
     </main>
+
+    <hr id="footer-line" class="footer-line">
+    <footer id="footer" class="footer">
+        <address id="address" class="address white-text">
+            Email: <a id="email" class="antag" href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a><br>
+            Website: <a id="web" class="antag" href="https://www.devtechitsolution.in">www.devtechitsolution.in</a>
+        </address>
+        <p id="copy" class="copy white-text"><small id="copytext" class="text white-text">&copy; 2026 DevTech IT Solution.</small></p>
+    </footer>
 
 </body>
 

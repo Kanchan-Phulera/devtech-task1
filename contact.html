@@ -5,71 +5,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
+    <link rel="stylesheet" href="./style.css">
+
 </head>
 
-<body>
-    <header>
-        <h1>DevTech IT Solution</h1>
-        <p>Your Vision. Our Tech.</p>
+<body id="body" class="page">
+            <header id="header" class="header">
+        <hgroup id="brand" class="cname">
+            <img id="logo" class="logo" src="svg/student.svg" width="30" height="50" alt="">
+            <h1 id="title" class="title white-text">DevTech IT Solution</h1>
+        </hgroup>
+        <p id="tag" class="vision white-text">Your Vision. Our Tech.</p>
+        <nav id="nav" class="nav">
+            <a id="home" class="antag" href="index.html" style="text-decoration: none;">Home</a>
+            <a id="about" class="antag" href="about.html" style="text-decoration: none;">About Us</a>
+            <a id="intern" class="antag" href="internship.html" style="text-decoration: none;">Internships</a>
+            <a id="register" class="antag" href="registration.html" style="text-decoration: none;">Registration</a>
+            <a id="dash" class="antag" href="student-dashboard.html" style="text-decoration: none;">Dashboard</a>
+            <a id="attend" class="antag" href="attendance.html" style="text-decoration: none;">Attendance</a>
+            <a id="gallery" class="antag" href="gallery.html" style="text-decoration: none;">Gallery</a>
+            <a id="faq" class="antag" href="faq.html" style="text-decoration: none;">FAQ</a>
+            <a id="contact" class="antag" href="contact.html" style="text-decoration: none;">Contact Us</a>
+            <a id="docs" class="antag" href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
+        </nav>
     </header>
 
-    <nav>
-        <a href="index.html" style="text-decoration: none;">Home</a> | &nbsp;
-        <a href="about.html" style="text-decoration: none;">About Us</a> | &nbsp;
-        <a href="internship.html" style="text-decoration: none;">Internships</a> | &nbsp;
-        <a href="registration.html" style="text-decoration: none;">Registration</a> | &nbsp;
-        <a href="student-dashboard.html" style="text-decoration: none;">Dashboard</a> | &nbsp;
-        <a href="attendance.html" style="text-decoration: none;">Attendance</a> | &nbsp;
-        <a href="gallery.html" style="text-decoration: none;">Gallery</a> | &nbsp;
-        <a href="faq.html" style="text-decoration: none;">FAQ</a> | &nbsp;
-        <a href="contact.html" style="text-decoration: none;">Contact Us</a> | &nbsp;
-        <a href="html-reference.html" style="text-decoration: none;">HTML Documentation</a>
-    </nav>
-    <hr>
-    <main>
-        <h1>Contact Us</h1>
+    <hr id="line" class="line">
+    <main id="main" class="main">
+        <h1 id="heading" class="heading white-text">Contact Us</h1>
 
-        <p>If you have any questions about internships or
+        <p id="intro" class="text white-text">If you have any questions about internships or
             registration, feel free to contact us.</p>
 
-        <section>
-            <h2>Contact Details</h2>
-            <address>
+        <section id="details" class="section">
+            <h2 id="detail-title" class="heading white-text">Contact Details</h2>
+            <address id="address" class="address white-text">
                 DevTech IT Solution <br>
                 Email:
-                <a href="mailto:hr@devtechitsolution.in" style="text-decoration: none;">
+                <a id="mailto" class="antag" href="mailto:hr@devtechitsolution.in" style="text-decoration: none;">
                     hr@devtechitsolution.in
                 </a>
                 <br>
                 Website:
-                <a href="https://www.devtechitsolution.in" style="text-decoration: none;">
+                <a id="web" class="antag" href="https://www.devtechitsolution.in" style="text-decoration: none;">
                     www.devtechitsolution.in
                 </a>
             </address>
         </section>
-        <hr>
-        <section>
-            <h2>Send Your Query</h2>
+        <hr id="midline" class="line">
+        <section id="query" class="section">
+            <h2 id="query-title" class="heading white-text">Send Your Query</h2>
 
-            <form>
-                <label for="name">Name:</label>
-                <input type="text" id="name" placeholder="Enter your name" required>
+            <form id="form" class="form" name="query">
+                <label id="name-label" class="label white-text" for="name">Name:</label>
+                <input type="text" id="name" name="name" class="input" placeholder="Enter your name" required>
                 <br><br>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" placeholder="Enter your email" required>
+                <label id="email-label" class="label white-text" for="email">Email:</label>
+                <input type="email" id="email" name="email" class="input" placeholder="Enter your email" required>
                 <br><br>
 
-                <label for="message">Message:</label>
+                <label id="msg-label" class="label white-text" for="message">Message:</label>
                 <br>
-                <textarea id="message" rows="5" cols="40" placeholder="Enter your message" required></textarea>
+                <textarea id="message" name="message" class="input" rows="5" cols="40" placeholder="Enter your message" required></textarea>
                 <br><br>
 
-                <button type="submit">Submit</button>
-                <button type="reset">Clear</button>
+                <button id="submit" name="submit" class="button" type="submit">Submit</button>
+                <button id="clear" name="clear" class="button" type="reset">Clear</button>
             </form>
         </section>
     </main>
+
+    <hr id="footer-line" class="footer-line">
+    <footer id="footer" class="footer">
+        <address id="address" class="address white-text">
+            Email: <a id="email" class="antag" href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a><br>
+            Website: <a id="web" class="antag" href="https://www.devtechitsolution.in">www.devtechitsolution.in</a>
+        </address>
+        <p id="copy" class="copy white-text"><small id="copytext" class="text white-text">&copy; 2026 DevTech IT Solution.</small></p>
+    </footer>
 
 </body>
 

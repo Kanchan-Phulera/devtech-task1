@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #24344d;
+    background: #0b1f3a url("./image/Gemini_Generated_Image_137a26cdc0118f8e.png") center / cover fixed no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.white-text,
+.heading,
+.text,
+.item,
+.info {
+    color: #ffffff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 22px 0 0;
+    border-bottom: 3px solid #526b91;
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.18);
+}
+
+.cname {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.title {
+    color: #ffffff;
+    font-size: 34px;
+}
+
+.vision {
+    margin: 4px 0 14px;
+    color: #eef7ff;
+    text-align: center;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    width: 100%;
+    padding: 6px;
+}
+
+.nav .antag {
+    flex: 1;
+    margin: 0 4px;
+    padding: 4px 8px;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav .antag:is(:hover, :focus) {
+    color: #ffffff;
+    background: #526b91;
+}
+
+.nav .antag:is(:active, :visited) {
+    color: #60a5fa;
+}
+
+/* Links */
+.antag {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.antag:is(:hover, :focus, :active, :visited) {
+    color: #60a5fa;
+}
+
+.line {
+    display: none;
+}
+
+/* Main content */
+body > main,
+.main,
+.dashboard-main,
+.about-main {
+    width: min(1100px, 92%);
+    margin: 34px auto 48px;
+}
+
+.main > section,
+.notice,
+.links,
+.dashboard-box,
+.about-box {
+    margin-bottom: 22px;
+    padding: 24px;
+    color: #ffffff;
+    background: rgba(30, 41, 59, 0.78);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.28);
+    backdrop-filter: blur(8px);
+}
+
+.heading {
+    margin-top: 0;
+}
+
+.hero {
+    height: 400px;
+    overflow: hidden;
+    box-shadow: 0 -12px 30px rgba(255, 255, 255, 0.18), 0 12px 30px rgba(255, 255, 255, 0.18);
+}
+
+.bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Lists and links sections */
+.list {
+    padding-left: 22px;
+}
+
+.item {
+    margin: 7px 0;
+}
+
+.links .list {
+    list-style: none;
+}
+
+.links .antag:is(:hover, :focus, :active, :visited) {
+    color: #60a5fa;
+}
+
+
+/* Footer */
+.footer-line {
+    width: 100%;
+    height: 1px;
+    margin: 32px 0 0;
+    border: 0;
+    background: #eef7ff;
+}
+
+.footer {
+    padding: 28px 6%;
+    color: #eef7ff;
+}
+
+.footer .antag,
+.address,
+.copy,
+.copy .text {
+    color: #eef7ff;
+}
+
+.footer .antag:is(:hover, :focus, :active, :visited) {
+    color: #60a5fa;
+}
+
+.address {
+    font-style: normal;
+}
+
+/* About page */
+.about-box {
+    border-left: 5px solid #526b91;
+}
+
+.about-main #explore {
+    display: inline-block;
+    margin-bottom: 34px;
+    padding: 10px 16px;
+    color: #ffffff;
+    background: #526b91;
+    border-radius: 6px;
+}
+
+.about-main #explore:is(:hover, :focus, :active, :visited) {
+    color: #60a5fa;
+    background: #526b91;
+}
+
+.about-main .learn p {
+    margin: 10px 0;
+    line-height: 1.7;
+}
+
+.about-main .learn abbr,
+.about-main .learn dfn,
+.about-main .learn i,
+.about-main .learn q,
+.about-main .learn span {
+    color: #ffffff;
+    background: rgba(30, 41, 59, 0.78);
+}
+
+/* Buttons and forms */
+#apply {
+    color: #ffffff;
+    background: #0b1f3a;
+}
+
+#apply:hover {
+    background: #526b91;
+}
+
+form {
+    padding: 24px;
+    background: rgba(30, 41, 59, 0.78);
+    border-radius: 12px;
+}
+
+fieldset {
+    padding: 18px;
+    border: 2px solid #526b91;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+legend {
+    padding: 0 8px;
+}
+
+input,
+textarea,
+select,
+button,
+option,
+optgroup {
+    color: #ffffff;
+    background: #24344d;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ffffff;
+    opacity: 0.75;
+}
+
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"],
+input[type="color"] {
+    accent-color: #526b91;
+}
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"] {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 5px;
+}
